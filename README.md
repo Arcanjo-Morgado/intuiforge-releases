@@ -21,6 +21,10 @@ Cada doação ajuda a pagar as ferramentas e o tempo de desenvolvimento, e faz o
 be3446d6-7689-4cd8-85ce-1b82139b7b2d
 ```
 
+<img src="docs/pix-qrcode.png" alt="QR Code Pix para apoiar o IntuiForge" width="200">
+
+<sub>Aponte a câmera do app do seu banco para o QR Code ou copie a chave acima.</sub>
+
 Qualquer valor faz diferença. Se não puder doar, **compartilhar o IntuiForge** com quem gosta de Minecraft também ajuda muito. ⭐
 
 ---
