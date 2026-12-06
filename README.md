@@ -74,6 +74,16 @@ O app procura atualizações toda vez que abre e se atualiza com um clique.
 
 Abra uma [issue](https://github.com/Arcanjo-Morgado/intuiforge-releases/issues) contando o que aconteceu ou o que você gostaria de ver no IntuiForge.
 
+## Licença e termos de uso
+
+O IntuiForge é **gratuito, mas não é de código aberto**. © 2026 Raphael, todos os direitos reservados.
+
+- ✅ Pode: baixar daqui, usar à vontade e **publicar ou vender os mods que você criar** (eles são seus).
+- ✅ Pode: fazer vídeos e tutoriais, colocando o link oficial.
+- ❌ Não pode: repassar o instalador em outros sites, vender o app, copiar o código ou a interface, nem lançar uma versão modificada.
+
+Baixe **somente** pelo link oficial: [Releases](https://github.com/Arcanjo-Morgado/intuiforge-releases/releases/latest). Cópias de outros lugares podem conter vírus. Termos completos em [LICENSE](LICENSE).
+
 ---
 
 <div align="center">
