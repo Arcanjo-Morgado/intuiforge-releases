@@ -1,0 +1,78 @@
+name: 🐞 Relatar bug
+description: Algo no IntuiForge não funcionou como deveria.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Quanto mais detalhes, mais rápido dá para corrigir.
+        Antes de enviar, veja se alguém já não relatou o mesmo problema na lista de issues.
+  - type: input
+    id: versao-app
+    attributes:
+      label: Versão do IntuiForge
+      description: Aparece no menu Ajuda ou na tela inicial do app.
+      placeholder: "ex.: 1.0.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Loader escolhido na exportação
+      options:
+        - NeoForge
+        - Forge
+        - Fabric
+        - Quilt
+        - Não cheguei a exportar
+    validations:
+      required: true
+  - type: input
+    id: versao-jogo
+    attributes:
+      label: Versão do Minecraft
+      placeholder: "ex.: Java 26.1.2"
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Sistema operacional
+      placeholder: "ex.: Windows 11"
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que você fez até o problema aparecer?
+      description: Conte passo a passo, como se fosse ensinar alguém a repetir o erro.
+      placeholder: |
+        1. Abri o editor de itens
+        2. Criei uma espada nova
+        3. Cliquei em Exportar
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava que acontecesse?
+    validations:
+      required: true
+  - type: textarea
+    id: ocorrido
+    attributes:
+      label: O que aconteceu de verdade?
+      description: Se apareceu alguma mensagem de erro, copie o texto dela aqui.
+    validations:
+      required: true
+  - type: textarea
+    id: prints
+    attributes:
+      label: Prints, vídeos ou arquivos de log
+      description: |
+        Arraste imagens ou arquivos para esta caixa.
+        Se o Minecraft fechou sozinho, o arquivo `latest.log` (pasta `logs` do jogo) ajuda muito.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Mais alguma coisa?
+      description: Qualquer detalhe que possa ajudar.
