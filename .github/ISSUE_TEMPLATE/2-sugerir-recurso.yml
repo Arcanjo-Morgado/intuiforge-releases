@@ -1,0 +1,40 @@
+name: 💡 Sugerir recurso
+description: Tem uma ideia para deixar o IntuiForge melhor? Conte aqui.
+title: "[Ideia] "
+labels: ["sugestão"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Toda ideia é bem-vinda! Antes de enviar, veja se alguém já não sugeriu algo parecido. Se sim, deixe um 👍 lá.
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a sua ideia?
+      description: Descreva o que você gostaria que o IntuiForge fizesse.
+      placeholder: "ex.: Poder criar mobs novos com o construtor 3D."
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por que isso seria útil?
+      description: Que mod você quer criar e o que hoje te impede?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Em que parte do app?
+      options:
+        - Blocos e itens
+        - Construtor 3D / visual
+        - Blocos de lógica (comportamento)
+        - Receitas
+        - Exportação / versões do jogo
+        - Outra
+  - type: textarea
+    id: exemplos
+    attributes:
+      label: Exemplos ou imagens
+      description: Desenhos, prints ou mods parecidos que mostram a ideia. Arraste para esta caixa.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Dúvidas e conversas
+    url: https://github.com/Arcanjo-Morgado/intuiforge-releases/discussions
+    about: Para perguntar como fazer algo, mostrar seu mod ou trocar ideias com a comunidade.
+  - name: 💚 Apoiar o IntuiForge
+    url: https://github.com/Arcanjo-Morgado/intuiforge-releases#-apoie-o-intuiforge
+    about: Doe pelo Pix e ajude o app a crescer.
